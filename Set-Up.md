@@ -1,12 +1,14 @@
+To run the code in this repo, you need Python 3.4 or greater installed correctly on your development workstation, as well as pip.
+
 ## Set up venv
 
-This Python repo uses venv. To set up venv, go to the repo root directory and enter:
+This Python repo uses the built in virtual environment, venv. To set up venv, go to the repo root directory and enter:
 
 ```
 python -m venv ./venv
 ```
 
-This command works on Windows, Mac and Linux (although you may need to use `python3` for your platform).
+This command works on Windows, Mac and Linux (although you may need to substitute `python3` for your platform).
 
 Depending on your platform, you'll need to activate your virtual environment.
 
@@ -18,6 +20,32 @@ In the repo root directory, enter these commands in PowerShell:
 cd .\venv\Scripts\
 .\Activate.ps1
 ```
+
+### Linux or Mac with bash
+
+Activate your venv with this bash command entered at the root of the project folder:
+
+```
+source ./venv/bin/activate 
+```
+
+### Linux or Mac with fish
+
+If you're using fish as your shell, you can activate venv like this:
+
+```
+set VIRTUAL_ENV "/home/neil/repos/oset/VersaEDM-Backend/venv"
+```
+
+### Installing required packages
+
+Once venv is active, your command line should display `(venv)` before the prompt. Then, use pip to install the required Python packages:
+
+```bash
+pip install -r requirements.txt
+pip install -r requirements-dev.txt
+```
+This will ensure you've installed the correct versions of each package.
 
 ## Setup: Docker
 
@@ -34,7 +62,6 @@ Install the latest docker using snap:
 ```bash
 sudo snap install docker
 ```
-
 ### Build and Run Your Own Docker Instance
 
 Once you've installed the packages you need using venv, and have docker installed as well, you can run the app locally on port 8080 using the following Bash commands from the project root:
@@ -43,6 +70,10 @@ Once you've installed the packages you need using venv, and have docker installe
 sudo docker build -t versa .
 sudo docker run -it --rm --name versa-app -p 8080:8080 versa
 ```
+
+Note that you can skip `sudo` when running these commands in PowerShell on Windows 10.
+
+## Test the API
 
 Then you can run the browser app to consume the API endpoints defined in it. Currently only POST /party and GET /parties are defined. 
 
