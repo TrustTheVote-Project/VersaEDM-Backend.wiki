@@ -1,4 +1,10 @@
-This Python repo uses venv. 
+This Python repo uses venv. To set up venv, go to the repo root directory and enter:
+
+```
+python -m venv ./venv
+```
+
+This command works on Windows, Mac and Linux (although you may need to use `python3` for your platform).
 
 You'll also need to install docker.
 
