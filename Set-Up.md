@@ -19,7 +19,23 @@ cd .\venv\Scripts\
 .\Activate.ps1
 ```
 
+## Setup: Docker
+
 You'll also need to install docker.
+
+### Installing Docker in Windows 10
+
+We recommend using chocolately to install the most current version of the Docker Desktop package.
+
+### Installing Docker in Linux
+
+Install the latest docker using snap:
+
+```bash
+sudo snap install docker
+```
+
+### Build and Run Your Own Docker Instance
 
 Once you've installed the packages you need using venv, and have docker installed as well, you can run the app locally on port 8080 using the following Bash commands from the project root:
 
