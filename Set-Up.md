@@ -1,3 +1,5 @@
+## Set up venv
+
 This Python repo uses venv. To set up venv, go to the repo root directory and enter:
 
 ```
@@ -5,6 +7,17 @@ python -m venv ./venv
 ```
 
 This command works on Windows, Mac and Linux (although you may need to use `python3` for your platform).
+
+Depending on your platform, you'll need to activate your virtual environment.
+
+### Windows 10 with PowerShell
+
+In the repo root directory, enter these commands in PowerShell:
+
+```
+cd .\venv\Scripts\
+.\Activate.ps1
+```
 
 You'll also need to install docker.
 
