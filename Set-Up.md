@@ -1,4 +1,8 @@
-You can run the app locally on port 8080 using the following Bash commands from the project root:
+This Python repo uses venv. 
+
+You'll also need to install docker.
+
+Once you've installed the packages you need using venv, and have docker installed as well, you can run the app locally on port 8080 using the following Bash commands from the project root:
 
 ```bash
 sudo docker build -t versa .
