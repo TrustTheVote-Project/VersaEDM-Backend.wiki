@@ -8,7 +8,7 @@ This Python repo uses the built in virtual environment, venv. To set up venv, go
 python -m venv ./venv
 ```
 
-This command works on Windows, Mac and Linux (although you may need to substitute `python3` for your platform).
+This command works on Windows, Mac and Linux (although you may need to substitute `python3` for your platform, or use the backslash for Windows).
 
 Depending on your platform, you'll need to activate your virtual environment.
 
